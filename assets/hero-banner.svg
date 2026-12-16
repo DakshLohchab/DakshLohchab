@@ -1,94 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Daksh Lohchab — VLSI Engineer and Robotics Enthusiast">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Daksh Lohchab — VLSI Engineer, Robotics Builder and 3D Hardware Visualizer">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090D" />
-      <stop offset="50%" stop-color="#0C1118" />
-      <stop offset="100%" stop-color="#080B10" />
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="48%" stop-color="#0C1424" />
+      <stop offset="100%" stop-color="#0B0F1D" />
     </linearGradient>
-    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.95" />
+    <radialGradient id="glowCyan" cx="20%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#00D9FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="82%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="50%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="35%" stop-color="#3B82F6" />
+      <stop offset="70%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F59E0B" />
     </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCD34D" />
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="dieSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
       <stop offset="100%" stop-color="#D97706" />
     </linearGradient>
-    <linearGradient id="dieFace" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E2A38" />
-      <stop offset="100%" stop-color="#091520" />
-    </linearGradient>
-    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
     </pattern>
   </defs>
 
-  <rect width="1000" height="260" rx="14" fill="url(#bgGrad)" />
-  <rect width="1000" height="260" rx="14" fill="url(#microGrid)" />
-  <rect x="0.5" y="0.5" width="999" height="259" rx="13.5" fill="none" stroke="#1E293B" />
+  <rect width="1000" height="290" rx="16" fill="url(#heroBg)" />
+  <rect width="1000" height="290" rx="16" fill="url(#grid24)" />
+  <rect width="1000" height="290" rx="16" fill="url(#glowCyan)" />
+  <rect width="1000" height="290" rx="16" fill="url(#glowViolet)" />
+  <rect width="1000" height="290" rx="16" fill="url(#glowAmber)" />
+  <rect x="1" y="1" width="998" height="288" rx="15" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
 
-  <!-- Left Isometric 3D Silicon Chip Accent -->
-  <g transform="translate(120, 130)">
+  <!-- Top Colorful Spectrum Bar -->
+  <rect x="28" y="14" width="944" height="3" rx="1.5" fill="url(#accentBar)" opacity="0.85" />
+
+  <!-- Left: Animated 3D Isometric VLSI Silicon Package -->
+  <g transform="translate(122, 148)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite" />
-      <!-- Substrate shadow -->
-      <polygon points="0,42 54,14 0,-14 -54,14" fill="#00D9FF" fill-opacity="0.08" />
-      <!-- Substrate base -->
-      <polygon points="0,34 52,8 0,-18 -52,8" fill="#132233" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2" />
-      <polygon points="-52,8 0,34 0,42 -52,16" fill="#0B1520" stroke="#1E3A5F" stroke-width="0.8" />
-      <polygon points="52,8 0,34 0,42 52,16" fill="#0F1E2E" stroke="#1E3A5F" stroke-width="0.8" />
-      <!-- Floating Silicon Die -->
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="4.8s" repeatCount="indefinite" />
+      <!-- Glow Pad -->
+      <polygon points="0,54 66,20 0,-14 -66,20" fill="#00D9FF" fill-opacity="0.12" />
+      <!-- BGA Substrate -->
+      <polygon points="0,42 62,10 0,-22 -62,10" fill="#132238" stroke="#38BDF8" stroke-width="1.4" />
+      <polygon points="-62,10 0,42 0,52 -62,20" fill="#0B1626" stroke="#1E3A5F" />
+      <polygon points="62,10 0,42 0,52 62,20" fill="#0F1F33" stroke="#1E3A5F" />
+      <!-- Copper Interposer -->
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0,-10; 0,-16; 0,-10" dur="5s" repeatCount="indefinite" />
-        <polygon points="0,16 32,0 0,-16 -32,0" fill="url(#dieFace)" stroke="#00D9FF" stroke-width="1.4" />
-        <polygon points="0,9 18,0 0,-9 -18,0" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-opacity="0.85" />
-        <circle cx="0" cy="0" r="3" fill="#00D9FF">
-          <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,-10; 0,-15; 0,-10" dur="4.8s" repeatCount="indefinite" />
+        <polygon points="0,28 44,5 0,-18 -44,5" fill="#1C1917" stroke="url(#goldMetal)" stroke-width="1.3" />
+      </g>
+      <!-- Iridescent Silicon Die -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-24; 0,-34; 0,-24" dur="4.8s" repeatCount="indefinite" />
+        <polygon points="0,18 34,0 0,-18 -34,0" fill="url(#dieSurface)" stroke="#00D9FF" stroke-width="1.6" />
+        <polygon points="0,9 18,0 0,-9 -18,0" fill="none" stroke="url(#goldMetal)" stroke-width="1.2" />
+        <circle cx="0" cy="0" r="4" fill="#00D9FF">
+          <animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite" />
         </circle>
       </g>
     </g>
   </g>
 
-  <!-- Right Isometric 3D Robotic Joint / Polyhedron Accent -->
-  <g transform="translate(880, 130)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,-4; 0,4; 0,-4" dur="5.6s" repeatCount="indefinite" />
-      <polygon points="0,-40 38,-18 38,22 0,44 -38,22 -38,-18" fill="#0D1724" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1.2" />
-      <line x1="0" y1="-40" x2="0" y2="44" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
-      <line x1="-38" y1="-18" x2="38" y2="22" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
-      <line x1="38" y1="-18" x2="-38" y2="22" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
-      <polygon points="0,-24 22,-11 22,13 0,26 -22,13 -22,-11" fill="none" stroke="url(#goldGrad)" stroke-width="1.1" stroke-opacity="0.85">
-        <animateTransform attributeName="transform" type="rotate" values="0 0 1; 360 0 1" dur="24s" repeatCount="indefinite" />
-      </polygon>
-      <circle cx="0" cy="1" r="4" fill="#F59E0B" />
+  <!-- Right: Animated 3D Articulated Robotic Arm -->
+  <g transform="translate(880, 200)">
+    <!-- Machined Base -->
+    <ellipse cx="0" cy="14" rx="44" ry="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.3" />
+    <rect x="-24" y="-8" width="48" height="22" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2" />
+    <circle cx="0" cy="-10" r="10" fill="#F59E0B" stroke="#FDE047" stroke-width="1.2" />
+    <!-- Lower & Upper Arm Sweep -->
+    <g transform="translate(0, -10)">
+      <animateTransform attributeName="transform" type="rotate" values="-16 0 0; 10 0 0; -16 0 0" dur="5.2s" repeatCount="indefinite" />
+      <line x1="0" y1="0" x2="-28" y2="-58" stroke="#38BDF8" stroke-width="9" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-28" y2="-58" stroke="#0F172A" stroke-width="4" stroke-linecap="round" />
+      <circle cx="-28" cy="-58" r="8" fill="#A855F7" stroke="#E9D5FF" stroke-width="1.2" />
+      <g transform="translate(-28, -58)">
+        <animateTransform attributeName="transform" type="rotate" values="18 0 0; -14 0 0; 18 0 0" dur="5.2s" repeatCount="indefinite" />
+        <line x1="0" y1="0" x2="-46" y2="18" stroke="#00D9FF" stroke-width="7" stroke-linecap="round" />
+        <circle cx="-46" cy="18" r="5" fill="#F59E0B" />
+        <!-- Laser Scan Cone -->
+        <polygon points="-46,18 -64,52 -28,52" fill="#00D9FF" fill-opacity="0.22">
+          <animate attributeName="fill-opacity" values="0.12;0.34;0.12" dur="2.2s" repeatCount="indefinite" />
+        </polygon>
+      </g>
     </g>
   </g>
 
-  <!-- PCB Signal Traces -->
-  <path id="traceLeft" d="M 176 130 L 235 130 L 255 110 L 310 110" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
-  <path id="traceRight" d="M 824 130 L 765 130 L 745 150 L 690 150" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
-
-  <circle r="3" fill="#00D9FF">
-    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 176 130 L 235 130 L 255 110 L 310 110" />
+  <!-- Animated Signal Traces -->
+  <path d="M 190 156 L 245 156 L 266 132 L 315 132" fill="none" stroke="#1E3A5F" stroke-width="1.8" />
+  <path d="M 810 156 L 755 156 L 734 180 L 685 180" fill="none" stroke="#3B2764" stroke-width="1.8" />
+  <circle r="3.5" fill="#00D9FF">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 190 156 L 245 156 L 266 132 L 315 132" />
   </circle>
-  <circle r="3" fill="#F59E0B">
-    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 824 130 L 765 130 L 745 150 L 690 150" />
+  <circle r="3.5" fill="#A855F7">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 810 156 L 755 156 L 734 180 L 685 180" />
   </circle>
 
-  <!-- Center Typography -->
-  <text x="500" y="96" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="4">
-    SILICON ARCHITECTURE · AUTONOMOUS SYSTEMS
+  <!-- Center Hero Copy -->
+  <text x="500" y="76" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="3.5">
+    SILICON ARCHITECTURE · AUTONOMOUS ROBOTICS
   </text>
 
-  <text x="500" y="144" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
+  <text x="500" y="132" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">
     Daksh Lohchab
   </text>
 
-  <rect x="330" y="162" width="340" height="2" fill="url(#cyanGrad)">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+  <rect x="315" y="148" width="370" height="3" rx="1.5" fill="url(#accentBar)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite" />
   </rect>
 
-  <text x="500" y="196" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
-    VLSI Engineer · Robotics Builder · 3D Hardware &amp; Embedded Systems
-  </text>
+  <!-- Built-in Animated Role Cycler (Zero external SVG lag) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="600" text-anchor="middle">
+    <text x="500" y="188" fill="#00D9FF" opacity="0">
+      VLSI Engineer | Digital IC &amp; RTL Architect
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.22;0.25;1" dur="12s" repeatCount="indefinite" />
+    </text>
+    <text x="500" y="188" fill="#A855F7" opacity="0">
+      Autonomous Robotics &amp; Control Systems
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.29;0.47;0.5;1" dur="12s" repeatCount="indefinite" />
+    </text>
+    <text x="500" y="188" fill="#F59E0B" opacity="0">
+      3D Hardware Visualization &amp; Digital Twins
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.54;0.72;0.75;1" dur="12s" repeatCount="indefinite" />
+    </text>
+    <text x="500" y="188" fill="#10B981" opacity="0">
+      Bridging Silicon Physics &amp; Intelligent Machines
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.79;0.96;1" dur="12s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Bottom Colorful Discipline Pills Inside Banner -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="262" y="216" width="110" height="28" rx="14" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-opacity="0.5" />
+    <text x="317" y="234" fill="#67E8F9">VLSI &amp; RTL</text>
+
+    <rect x="384" y="216" width="112" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5" />
+    <text x="440" y="234" fill="#6EE7B7">Robotics &amp; ROS 2</text>
+
+    <rect x="508" y="216" width="114" height="28" rx="14" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.5" />
+    <text x="565" y="234" fill="#D8B4FE">3D WebGL &amp; Sim</text>
+
+    <rect x="634" y="216" width="104" height="28" rx="14" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.5" />
+    <text x="686" y="234" fill="#FCD34D">Embedded C++</text>
+  </g>
 </svg>

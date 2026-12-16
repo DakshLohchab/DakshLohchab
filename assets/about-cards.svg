@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="About Daksh Lohchab — Engineering Pillars">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="100%" stop-color="#0D1322" />
+    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="320" rx="14" fill="url(#aboutBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Card 1: Top Left -->
+  <g transform="translate(24, 24)">
+    <rect width="416" height="126" rx="10" fill="#101829" stroke="#00D9FF" stroke-opacity="0.38" />
+    <rect x="0" y="0" width="416" height="4" rx="2" fill="url(#c1)" />
+    <text x="20" y="34" fill="#00D9FF" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600">01 · SILICON ARCHITECTURE</text>
+    <text x="20" y="58" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">The VLSI Engineer</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Designing digital IC architectures, RTL pipelines, and</text>
+    <text x="20" y="103" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">high-reliability embedded systems from logic to silicon.</text>
+    <circle cx="390" cy="28" r="4" fill="#00D9FF">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Card 2: Top Right -->
+  <g transform="translate(460, 24)">
+    <rect width="416" height="126" rx="10" fill="#101829" stroke="#10B981" stroke-opacity="0.38" />
+    <rect x="0" y="0" width="416" height="4" rx="2" fill="url(#c2)" />
+    <text x="20" y="34" fill="#10B981" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600">02 · AUTONOMOUS SYSTEMS</text>
+    <text x="20" y="58" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">The Robotics Builder</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Developing autonomous robotic platforms, kinematic</text>
+    <text x="20" y="103" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">control loops, sensor-fusion nodes, and ROS 2 systems.</text>
+    <circle cx="390" cy="28" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="0.6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Card 3: Bottom Left -->
+  <g transform="translate(24, 170)">
+    <rect width="416" height="126" rx="10" fill="#101829" stroke="#A855F7" stroke-opacity="0.38" />
+    <rect x="0" y="0" width="416" height="4" rx="2" fill="url(#c3)" />
+    <text x="20" y="34" fill="#C084FC" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600">03 · SPATIAL WEBGL &amp; 3D</text>
+    <text x="20" y="58" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">The 3D Hardware Visualizer</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Building interactive Three.js and WebGL digital twins,</text>
+    <text x="20" y="103" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">custom GLSL shaders, and real-time 3D hardware tools.</text>
+    <circle cx="390" cy="28" r="4" fill="#A855F7">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Card 4: Bottom Right -->
+  <g transform="translate(460, 170)">
+    <rect width="416" height="126" rx="10" fill="#101829" stroke="#F59E0B" stroke-opacity="0.38" />
+    <rect x="0" y="0" width="416" height="4" rx="2" fill="url(#c4)" />
+    <text x="20" y="34" fill="#FBBF24" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600">04 · CONTINUOUS GROWTH</text>
+    <text x="20" y="58" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">The Open-Source Learner</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Exploring ASIC verification flows, spatial simulation</text>
+    <text x="20" y="103" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">engines, and collaborative open-source tooling.</text>
+    <circle cx="390" cy="28" r="4" fill="#F59E0B">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

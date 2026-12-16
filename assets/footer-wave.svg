@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="50%" stop-color="#0D172B" />
+      <stop offset="100%" stop-color="#090D18" />
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="120" rx="14" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <path d="M 0 78 Q 225 46 450 78 T 900 78 L 900 120 L 0 120 Z" fill="url(#waveCyan)" opacity="0.55">
+    <animate attributeName="d" values="M 0 78 Q 225 46 450 78 T 900 78 L 900 120 L 0 120 Z; M 0 78 Q 225 104 450 72 T 900 78 L 900 120 L 0 120 Z; M 0 78 Q 225 46 450 78 T 900 78 L 900 120 L 0 120 Z" dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <text x="450" y="48" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">
+    Let's build something extraordinary together
+  </text>
+  <text x="450" y="74" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, Menlo, monospace" font-size="12">
+    VLSI · Autonomous Robotics · 3D Interactive Hardware
+  </text>
+</svg>

@@ -253,6 +253,139 @@ async function startServer() {
     }
   });
 
+  function escapeXml(str: string): string {
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&apos;');
+  }
+
+  function buildGitHubStatsSvg(payload: GitHubStatsPayload): string {
+    const login = escapeXml(payload.user.login);
+    const langs = payload.languages.slice(0, 8);
+    const totalPct = langs.reduce((acc, l) => acc + l.percentage, 0) || 100;
+
+    let barX = 20;
+    const barTotalWidth = 376;
+    const barRects = langs
+      .map((lang, i) => {
+        const w =
+          i === langs.length - 1
+            ? Math.max(0, 20 + barTotalWidth - barX)
+            : Math.max(6, Math.round((lang.percentage / totalPct) * barTotalWidth));
+        const rect = `<rect x="${barX}" y="50" width="${w}" height="12" fill="${escapeXml(lang.color)}" />`;
+        barX += w;
+        return rect;
+      })
+      .join('\n      ');
+
+    const langRows = langs
+      .map((lang, idx) => {
+        const col = idx % 2;
+        const row = Math.floor(idx / 2);
+        const x = col === 0 ? 20 : 216;
+        const textX = x + 18;
+        const pctX = col === 0 ? 192 : 396;
+        const y = 84 + row * 34;
+        const shortName = escapeXml(lang.name.length > 13 ? `${lang.name.slice(0, 12)}…` : lang.name);
+        return `
+      <rect x="${x}" y="${y}" width="10" height="10" rx="2" fill="${escapeXml(lang.color)}" />
+      <text x="${textX}" y="${y + 9}" fill="#E2E8F0">${shortName}</text>
+      <text x="${pctX}" y="${y + 9}" text-anchor="end" fill="#67E8F9" font-weight="700">${lang.percentage.toFixed(1)}%</text>`;
+      })
+      .join('');
+
+    const featured =
+      payload.topRepos.length > 0
+        ? escapeXml(`Featured: ${payload.topRepos.map((r) => r.name).join(' · ')}`)
+        : 'Public GitHub repositories';
+
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 295" width="900" height="295" role="img" aria-label="${login} Live GitHub Statistics and Languages Breakdown">
+  <defs>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="100%" stop-color="#0D1426" />
+    </linearGradient>
+    <linearGradient id="topSpec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="295" rx="14" fill="url(#statsBg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="24" y="12" width="852" height="3" rx="1.5" fill="url(#topSpec)" opacity="0.85" />
+
+  <g transform="translate(24, 30)">
+    <rect width="416" height="240" rx="10" fill="#101829" stroke="#00D9FF" stroke-opacity="0.35" />
+    <text x="20" y="32" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">GitHub Statistics</text>
+    <text x="396" y="32" text-anchor="end" fill="#00D9FF" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">@${login}</text>
+
+    <g transform="translate(20, 52)">
+      <rect width="180" height="68" rx="8" fill="#090D16" stroke="#1E293B" />
+      <text x="14" y="24" fill="#38BDF8" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Public Repos</text>
+      <text x="14" y="52" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">${payload.user.publicRepos}</text>
+
+      <rect x="196" y="0" width="180" height="68" rx="8" fill="#090D16" stroke="#1E293B" />
+      <text x="210" y="24" fill="#FBBF24" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Total Stars</text>
+      <text x="210" y="52" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">${payload.stats.totalStars}</text>
+
+      <rect x="0" y="80" width="180" height="68" rx="8" fill="#090D16" stroke="#1E293B" />
+      <text x="14" y="104" fill="#A855F7" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Total Forks</text>
+      <text x="14" y="132" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">${payload.stats.totalForks}</text>
+
+      <rect x="196" y="80" width="180" height="68" rx="8" fill="#090D16" stroke="#1E293B" />
+      <text x="210" y="104" fill="#10B981" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Followers</text>
+      <text x="210" y="132" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">${payload.user.followers}</text>
+    </g>
+
+    <text x="20" y="224" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="11">${featured}</text>
+  </g>
+
+  <g transform="translate(460, 30)">
+    <rect width="416" height="240" rx="10" fill="#101829" stroke="#8B5CF6" stroke-opacity="0.35" />
+    <text x="20" y="32" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Languages Breakdown</text>
+    <text x="396" y="32" text-anchor="end" fill="#C084FC" font-family="ui-monospace, Menlo, monospace" font-size="11.5">${langs.length} languages</text>
+
+    <clipPath id="barClip"><rect x="20" y="50" width="376" height="12" rx="6" /></clipPath>
+    <g clip-path="url(#barClip)">
+      ${barRects}
+    </g>
+
+    <g font-family="ui-monospace, Menlo, monospace" font-size="12">${langRows}
+    </g>
+
+    <text x="20" y="224" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="11">Weighted across public GitHub repositories</text>
+  </g>
+</svg>
+`;
+  }
+
+  app.post('/api/sync-readme-stats', async (req, res) => {
+    const rawUser = String(req.body?.username || 'DakshLohchab').trim();
+    if (!/^[a-zA-Z0-9-]{1,39}$/.test(rawUser)) {
+      res.status(400).json({ error: 'Invalid GitHub username format' });
+      return;
+    }
+
+    const cached = githubCache.get(rawUser.toLowerCase());
+    if (!cached) {
+      res.status(400).json({ error: 'Fetch GitHub stats first before syncing to README.md' });
+      return;
+    }
+
+    try {
+      const svgContent = buildGitHubStatsSvg(cached.payload);
+      await fs.writeFile(path.join(__dirname, 'assets', 'github-stats-card.svg'), svgContent, 'utf-8');
+      res.json({ ok: true, username: cached.payload.user.login });
+    } catch (err) {
+      console.error('Failed to write github-stats-card.svg:', err);
+      res.status(500).json({ error: 'Unable to update github-stats-card.svg' });
+    }
+  });
+
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
       server: { middlewareMode: true },

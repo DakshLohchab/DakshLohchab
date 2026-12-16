@@ -1,20 +1,16 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Daksh Lohchab — VLSI Engineer & Robotics Builder" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=680&lines=VLSI+Engineer+%7C+Digital+IC+%26+RTL+Architect;Autonomous+Robotics+%26+Control+Systems;3D+Hardware+Visualization+%26+Digital+Twins;Bridging+Silicon+Physics+and+Intelligent+Machines" alt="Typing Animation" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Daksh Lohchab — VLSI Engineer, Robotics Builder & 3D Hardware Visualizer" />
 </div>
 
 <p align="center">
   <a href="https://github.com/DakshLohchab?tab=repositories">
     <img src="https://img.shields.io/badge/Explore%20Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=090B0F" alt="Explore Repos" />
   </a>
-  <a href="https://linkedin.com/in/daksh-lohchab">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/daksh-lohchab-10a431324">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Get%20In%20Touch-0F172A?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Email" />
+  <a href="mailto:daksh2006gb@gmail.com">
+    <img src="https://img.shields.io/badge/Email%20Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -23,68 +19,24 @@
 ## 3D Hardware & Silicon Architecture
 
 <div align="center">
-  <img src="./assets/vlsi-3d-chip.svg" width="100%" alt="3D Exploded VLSI Package and Kinematic Architecture" />
+  <img src="./assets/vlsi-3d-chip.svg" width="100%" alt="3D Exploded VLSI Package and Robotic Micro-Prober" />
 </div>
-
-> **"Engineering excellence is the intersection of innovation, precision, and purpose."**
 
 ---
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>The Engineer</h3>
-      <p>Designing digital VLSI architectures, RTL pipelines, and high-reliability embedded systems that push hardware performance forward.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>The Robotics Builder</h3>
-      <p>Developing autonomous robotic platforms, kinematic control loops, sensor-fusion nodes, and real-time 3D digital twins.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>The 3D &amp; Hardware Visualizer</h3>
-      <p>Building interactive Three.js and WebGL hardware visualizers, digital twins, and real-time 3D engineering simulations.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>The Open-Source Learner</h3>
-      <p>Continuously exploring silicon design methodologies, spatial simulation engines, and collaborative engineering tooling.</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/about-cards.svg" width="100%" alt="Engineering Pillars — VLSI, Robotics, 3D Visualization, Open Source" />
+</div>
 
 ---
 
 ## Core Competencies & Workflow
 
 <div align="center">
-  <img src="./assets/pipeline-wave.svg" width="100%" alt="Engineering Lifecycle Signal Pipeline" />
+  <img src="./assets/competencies-3d.svg" width="100%" alt="Core Competencies and Engineering Signal Pipeline" />
 </div>
-
-<table>
-  <tr>
-    <td width="50%">
-      <strong>VLSI &amp; Digital Design</strong><br />
-      RTL synthesis, Verilog / SystemVerilog verification, timing closure, circuit simulation
-    </td>
-    <td width="50%">
-      <strong>Robotics &amp; Control</strong><br />
-      Autonomous navigation, kinematics, ROS 2, sensor integration, Gazebo physics
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>3D Graphics &amp; Simulation</strong><br />
-      Three.js / WebGL spatial views, Blender 3D modeling, interactive hardware visualization
-    </td>
-    <td width="50%">
-      <strong>Embedded &amp; Firmware</strong><br />
-      Microcontrollers, bare-metal C/C++, real-time scheduling, hardware-software co-design
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -117,39 +69,24 @@
 
 ---
 
-## Live GitHub Telemetry
+## GitHub Statistics & Languages Breakdown
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DakshLohchab&theme=tokyonight&show_icons=true&hide_border=true&bg_color=090B0F&title_color=00D9FF&icon_color=00D9FF&text_color=E2E8F0&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DakshLohchab&layout=compact&theme=tokyonight&hide_border=true&bg_color=090B0F&title_color=00D9FF&text_color=E2E8F0" alt="Top Languages" />
+  <img src="./assets/github-stats-card.svg" width="100%" alt="DakshLohchab GitHub Statistics and Languages Breakdown" />
 </div>
 
 <div align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=DakshLohchab&theme=tokyonight&hide_border=true&background=090B0F&ring=00D9FF&fire=F59E0B&currStreakLabel=00D9FF" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=DakshLohchab&theme=radical&hide_border=true&background=070A12&ring=00D9FF&fire=F59E0B&currStreakLabel=00D9FF" alt="GitHub Streak" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DakshLohchab&bg_color=090B0F&color=00D9FF&line=00D9FF&point=F59E0B&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DakshLohchab&bg_color=070A12&color=00D9FF&line=8B5CF6&point=F59E0B&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 ---
 
-## Let's Collaborate
-
 <div align="center">
-
-| Co-Design | Research | Open Source | Hardware & 3D |
-|---|---|---|---|
-| **VLSI & Embedded Systems** | **Robotics & Autonomy** | **Developer & HDL Tooling** | **Interactive 3D Twins** |
-
-</div>
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=DakshLohchab.DakshLohchab&color=00D9FF" alt="Visitor Count" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B0F,50:0E2A38,100:00D9FF&height=95&section=footer" width="100%" alt="Animated Wave Footer" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Animated Wave Footer" />
 </div>

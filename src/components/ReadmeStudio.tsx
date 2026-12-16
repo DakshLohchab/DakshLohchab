@@ -59,10 +59,15 @@ export function ReadmeStudio({
 
   const handleSyncUsername = async (username: string) => {
     if (!markdown.trim() || !username.trim()) return;
+    await fetch('/api/sync-readme-stats', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username }),
+    }).catch(() => null);
+
     const updated = markdown
       .replace(/username=[a-zA-Z0-9-]+/g, `username=${username}`)
       .replace(/user=[a-zA-Z0-9-]+/g, `user=${username}`);
-    if (updated === markdown) return;
     const ok = await onSave(updated);
     if (ok) {
       setSavedNotice(true);
