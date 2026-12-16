@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110" role="img" aria-label="Engineering Lifecycle Signal Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D14" />
+      <stop offset="100%" stop-color="#0E141F" />
+    </linearGradient>
+  </defs>
+  <rect width="880" height="110" rx="10" fill="url(#pipeBg)" stroke="#1E293B" />
+
+  <!-- Signal bus line -->
+  <line x1="85" y1="44" x2="795" y2="44" stroke="#1E3A5F" stroke-width="2" />
+  <circle r="4" fill="#00D9FF">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 85 44 L 795 44" />
+  </circle>
+  <circle r="3" fill="#F59E0B">
+    <animateMotion dur="4s" begin="2s" repeatCount="indefinite" path="M 85 44 L 795 44" />
+  </circle>
+
+  <!-- 5 Stage Nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle">
+    <circle cx="85" cy="44" r="8" fill="#0D1724" stroke="#00D9FF" stroke-width="2" />
+    <text x="85" y="78" fill="#E2E8F0">01. Curiosity</text>
+
+    <circle cx="262" cy="44" r="8" fill="#0D1724" stroke="#00D9FF" stroke-width="2" />
+    <text x="262" y="78" fill="#E2E8F0">02. RTL &amp; 3D Modeling</text>
+
+    <circle cx="440" cy="44" r="8" fill="#0D1724" stroke="#F59E0B" stroke-width="2" />
+    <text x="440" y="78" fill="#E2E8F0">03. Simulation</text>
+
+    <circle cx="617" cy="44" r="8" fill="#0D1724" stroke="#00D9FF" stroke-width="2" />
+    <text x="617" y="78" fill="#E2E8F0">04. Hardware Build</text>
+
+    <circle cx="795" cy="44" r="8" fill="#0D1724" stroke="#00D9FF" stroke-width="2" />
+    <text x="795" y="78" fill="#E2E8F0">05. Real Impact</text>
+  </g>
+</svg>

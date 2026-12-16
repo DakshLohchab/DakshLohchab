@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Daksh Lohchab — VLSI Engineer and Robotics Enthusiast">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090D" />
+      <stop offset="50%" stop-color="#0C1118" />
+      <stop offset="100%" stop-color="#080B10" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="dieFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E2A38" />
+      <stop offset="100%" stop-color="#091520" />
+    </linearGradient>
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="260" rx="14" fill="url(#bgGrad)" />
+  <rect width="1000" height="260" rx="14" fill="url(#microGrid)" />
+  <rect x="0.5" y="0.5" width="999" height="259" rx="13.5" fill="none" stroke="#1E293B" />
+
+  <!-- Left Isometric 3D Silicon Chip Accent -->
+  <g transform="translate(120, 130)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite" />
+      <!-- Substrate shadow -->
+      <polygon points="0,42 54,14 0,-14 -54,14" fill="#00D9FF" fill-opacity="0.08" />
+      <!-- Substrate base -->
+      <polygon points="0,34 52,8 0,-18 -52,8" fill="#132233" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2" />
+      <polygon points="-52,8 0,34 0,42 -52,16" fill="#0B1520" stroke="#1E3A5F" stroke-width="0.8" />
+      <polygon points="52,8 0,34 0,42 52,16" fill="#0F1E2E" stroke="#1E3A5F" stroke-width="0.8" />
+      <!-- Floating Silicon Die -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-10; 0,-16; 0,-10" dur="5s" repeatCount="indefinite" />
+        <polygon points="0,16 32,0 0,-16 -32,0" fill="url(#dieFace)" stroke="#00D9FF" stroke-width="1.4" />
+        <polygon points="0,9 18,0 0,-9 -18,0" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-opacity="0.85" />
+        <circle cx="0" cy="0" r="3" fill="#00D9FF">
+          <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Isometric 3D Robotic Joint / Polyhedron Accent -->
+  <g transform="translate(880, 130)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-4; 0,4; 0,-4" dur="5.6s" repeatCount="indefinite" />
+      <polygon points="0,-40 38,-18 38,22 0,44 -38,22 -38,-18" fill="#0D1724" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1.2" />
+      <line x1="0" y1="-40" x2="0" y2="44" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
+      <line x1="-38" y1="-18" x2="38" y2="22" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
+      <line x1="38" y1="-18" x2="-38" y2="22" stroke="#00D9FF" stroke-opacity="0.25" stroke-width="1" />
+      <polygon points="0,-24 22,-11 22,13 0,26 -22,13 -22,-11" fill="none" stroke="url(#goldGrad)" stroke-width="1.1" stroke-opacity="0.85">
+        <animateTransform attributeName="transform" type="rotate" values="0 0 1; 360 0 1" dur="24s" repeatCount="indefinite" />
+      </polygon>
+      <circle cx="0" cy="1" r="4" fill="#F59E0B" />
+    </g>
+  </g>
+
+  <!-- PCB Signal Traces -->
+  <path id="traceLeft" d="M 176 130 L 235 130 L 255 110 L 310 110" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
+  <path id="traceRight" d="M 824 130 L 765 130 L 745 150 L 690 150" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
+
+  <circle r="3" fill="#00D9FF">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 176 130 L 235 130 L 255 110 L 310 110" />
+  </circle>
+  <circle r="3" fill="#F59E0B">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 824 130 L 765 130 L 745 150 L 690 150" />
+  </circle>
+
+  <!-- Center Typography -->
+  <text x="500" y="96" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="4">
+    SILICON ARCHITECTURE · AUTONOMOUS SYSTEMS
+  </text>
+
+  <text x="500" y="144" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
+    Daksh Lohchab
+  </text>
+
+  <rect x="330" y="162" width="340" height="2" fill="url(#cyanGrad)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="500" y="196" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    VLSI Engineer · Robotics Builder · 3D Hardware &amp; Embedded Systems
+  </text>
+</svg>
