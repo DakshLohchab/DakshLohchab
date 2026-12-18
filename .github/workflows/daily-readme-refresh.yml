@@ -1,0 +1,61 @@
+name: Daily README refresh
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-readme-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update refresh date
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import re
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          block = (
+              "<!-- daily-readme-refresh:start -->\n"
+              f"Last refreshed: {datetime.now(timezone.utc).date().isoformat()}\n"
+              "<!-- daily-readme-refresh:end -->"
+          )
+          pattern = re.compile(
+              r"<!-- daily-readme-refresh:start -->.*?<!-- daily-readme-refresh:end -->",
+              re.DOTALL,
+          )
+          if pattern.search(text):
+              text = pattern.sub(lambda _: block, text, count=1)
+          else:
+              hero_end = text.find("</div>")
+              if hero_end == -1:
+                  raise SystemExit("Could not find the hero banner section in README.md")
+              hero_end += len("</div>")
+              text = text[:hero_end] + "\n\n" + block + text[hero_end:]
+          readme.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Commit README change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README already has today's refresh date."
+            exit 0
+          fi
+          git commit -m "chore: refresh README date"
+          git push
