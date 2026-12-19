@@ -2,6 +2,10 @@
   <img src="./assets/hero-banner.svg" width="100%" alt="Daksh Lohchab — VLSI Engineer, Robotics Builder & 3D Hardware Visualizer" />
 </div>
 
+<!-- daily-readme-refresh:start -->
+Last refreshed: 2026-12-19
+<!-- daily-readme-refresh:end -->
+
 <p align="center">
   <a href="https://github.com/DakshLohchab?tab=repositories">
     <img src="https://img.shields.io/badge/Explore%20Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=090B0F" alt="Explore Repos" />
